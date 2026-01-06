@@ -1,0 +1,56 @@
+body {
+  margin: 0;
+  font-family: "Playfair Display", serif;
+  background: white;
+  color: #000;
+  line-height: 1.7;
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.hero h1 {
+  color: #800020;
+  font-size: 3rem;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+}
+
+.btn {
+  background: #D4AF37;
+  color: black;
+  padding: 14px 30px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 4px;
+}
+
+/* SECTIONS */
+section {
+  padding: 70px 15%;
+}
+
+section h2 {
+  color: #800020;
+}
+
+.alt {
+  background: #faf7f7;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 30px;
+  font-size: 0.9rem;
+}
